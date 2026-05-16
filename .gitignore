@@ -1,0 +1,17 @@
+# --- R spécifiques ---
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# --- Fichiers de projet RStudio ---
+.Rproj.user/
+*.Rproj
+
+# --- Fichiers de rendu et graphiques temporaires ---
+*.pdf
+.Rplot.ps
+
+# --- Systèmes d'exploitation ---
+Thumbs.db
+.DS_Store
